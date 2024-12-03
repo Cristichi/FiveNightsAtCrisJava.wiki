@@ -1,4 +1,4 @@
-# Prerequisite
+# Prerequisites
 * Java 17 or higher installed.
 
 # How to install
