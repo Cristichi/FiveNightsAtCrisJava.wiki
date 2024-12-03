@@ -17,7 +17,7 @@ Additionally, you also have a camera system to assist you. Having a Camera activ
 ## Keybindings
 - You can use the mouse, "A"/"D" or the left/right arrow keys to move left and right.
 - While looking at a door, you can press "Q"/"E" or the Space bar to close it. You cannot close a door unless you are looking at it.
-- You can use "W"/"S" or the up/down arrow keys to open or close the Cameras. You cannot move or close doors while using the Cameras.
+- You can use "W"/"S" or the up/down arrow keys to open or close the Cameras. While watching Cameras, use your mouse to click on a Camera to start watching that Camera. You cannot move or open/close doors while using the Cameras, but you can leave doors closed while you watch them.
 
 # Places
 Before you jump into the real thing, you will go through the Tutorial. The Tutorial happens on a simplified version of the real Office, and you are tasked with keeping up with the basic game mechanics. Here you will also lean about Maria and Bob.
