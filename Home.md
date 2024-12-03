@@ -1,3 +1,5 @@
+# Five Nights at Cris'
+
 Welcome to the Five Nights At Cris' wiki!
 
 # Another Five Nights at Freddy's fangame
