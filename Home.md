@@ -3,7 +3,7 @@
 Welcome to the Five Nights At Cris' wiki!
 
 # Another Five Nights at Freddy's fangame
-This game, FNAC, is divided into a Tutorial Night and 6 Nights _(some of them will not be available in pre-release builds. But I'm working on them)_. On the Tutorial Night and some other Nights you can see a piece of paper explaining how new Animatronics work. Also, on the Tutorial Night you will see some of the keybindings.
+Five Nights at Cris', or FNAC for short, is divided into a Tutorial Night and 6 Nights _(some of them will not be available in pre-release builds as I'm working on this project)_. On the Tutorial Night and some other Nights you can see a piece of paper explaining more or less how new Animatronics work. Also, on the Tutorial Night you will see some of the keybindings.
 
 Please feel free to play the game before reading the rest of this page, which will hint at how things work. Sometimes discovering things on the game works for a better experience!
 
@@ -24,10 +24,10 @@ Before you jump into the real thing, you will go through the Tutorial. The Tutor
 
 Afterwards, you will be met at the Restaurant. Cris' Restaurant used to be a fun place for both adults and children to spend the day and/or have lunch/dinner, but after the Cataclysm it became hostile to customers. Your job is to keep the place running for a few Nights while the shareholders figure out what to do with the place. Also, the shareholders were adamant that you do not use too much power since the bills are crazy expensive already for a place that is not generating income at the moment.
 
-At the Restaurant, once an Animatronic is at Corridors 3 or 4, they are ready to attack. They will usually wait a few seconds, then if your door is open you are done for. Otherwise, they seem to like going around the Dinning Area. Also, the Bathrooms are next to your room, so sounds there are scary, but worry not since there is nothing connecting it to your room. I think. Anyway, once you know all of this, you just need to get a hang of each Animatronic.
+At the Restaurant, once an Animatronic is at Corridors 3 or 4, they are ready to approach one of your Office's doors. Once one of them move from those Cameras, they may be next to your door. They will usually wait a few seconds, then if your door is open you are done for. You must be aware at all times of where each Animatronic is. Nonetheless, most of the Night they seem to like going around the Dinning Area. One more thing, the Bathrooms are next to your room, so sounds there are scary, but worry not since there is nothing connecting it to your room. I think. Anyway, once you know all of this, you just need to get a hang of each Animatronic.
 
 # Animatronics Drawings
-Each Animatronic Drawing has a different personality, and their behaviour will speed-up depending on the Night, so be extra careful after you have completed a few Nights! Whatever makes them move, is stronger each Night.
+Each Animatronic Drawing has a different personality, and their behaviour will speed-up depending on the Night. Be extra careful after you have completed a few Nights! Whatever makes them move, is growing stronger.
 
 ## Maria
 Maria is a free soul. She used to be good with children, taking their orders to the Kitchen, and complains or requests to the Offices. Also, during show hours, she formed some kind of band with Bob, singing songs to children. Cris, the owner, would also join them sometimes to play the piano. During Nights, she will roam the place, except that she likes to go to your right door. She will also avoid going into a route that will not allow her to go there. After the Tutorial, she starts most Nights at the Offices, but be sure to check beforehand just in case. Animatronics are not active during the day, so shareholders use her for something during meetings, which is why she is usually there.
