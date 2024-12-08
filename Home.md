@@ -1,6 +1,6 @@
 # Five Nights at Cris'
 
-Welcome to the Five Nights At Cris' wiki!
+Welcome to the Five Nights At Cris' wiki! To start playing right away, check [how to Install FNAC](https://github.com/Cristichi/FiveNightsAtCrisJava/wiki/Installing-Updating-FNAC).
 
 # Another Five Nights at Freddy's fangame
 Five Nights at Cris', or FNAC for short, is divided into a Tutorial Night and 6 Nights _(some of them will not be available in pre-release builds as I'm working on this project)_. On the Tutorial Night and some other Nights you can see a piece of paper explaining more or less how new Animatronics work. Also, on the Tutorial Night you will see some of the keybindings.
