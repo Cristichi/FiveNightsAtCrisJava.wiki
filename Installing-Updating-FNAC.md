@@ -1,6 +1,8 @@
 # Prerequisites
-* Java 17 or higher installed on any PC it supports.
-* Keyboard and Mouse.
+- Java 17 or higher installed. Therefore any PC that can run Java 17 (Linux, Windows or MacOS).
+- At least 1GB of RAM. I mean RAM that is not in use before you open the game. The game uses this much to have all loaded after Night starts, including images and sounds.
+- At least a potato. The better the potato the more fluidly it should be.
+- Keyboard and Mouse.
 
 # How to install from this GitHub
 1. Install Java 17 or higher if you don't have it or don't know if you have it already. You can follow [this tutorial](https://www.javatpoint.com/javafx-how-to-install-java) of my personal choice or any other.
@@ -26,5 +28,10 @@
 2. If you have it correctly installed and you are using Windows, it may be possible that the Windows association of .jar files (how Windows thinks .jar files must be executed) is broken. Try installing Java again, or look for similar issues on the Internet or StackOverflow.
 3. If nothing seems to work, please feel free to open a new Issue here on this GitHub project with as much information as you have of the error and what you tried. I may take some time to take a look, but I will try to help.
 
+# How to configure
+You should be ready to go. But, if you want, you can reduce the volume or change if the game runs in a window or fullscreen. You can always switch between windowed and fullscreen by pressing Alt+Enter or F11 at any point while the game is running.
+
+Now, if on the Tutorial Night it looks like the minutes at the top-right change much slower than once per second, you may want to close the game, open it again, go to the Settings page, and lower the FPS. Try not to lower them too much, since your actions will lose precision as well. Please note that the Tutorial Night is faster, but future Nights will take more than one real-time second to move the minutes, so only check this on the Tutorial Night.
+
 # Will there be a dedicated auto-updater in the future?
-Not planned yet, but anything is possible. Nonetheless, you can use the [Game Jolt app](https://gamejolt.com/app) to download [my game on their game library for PC](https://gamejolt.com/games/five_nights_at_cris/951759), which will make sure to keep you updated.
+Not planned yet, but anything is possible. Nonetheless, you can use the [Game Jolt app](https://gamejolt.com/app) to download [my game on their game library for PC](https://gamejolt.com/games/five_nights_at_cris/951759), which will make sure to keep you updated. If you know there is a new update, feel free to uninstall and install it again (you won't lose any progress or personal settings).
