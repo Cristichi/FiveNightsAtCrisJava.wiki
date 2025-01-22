@@ -5,7 +5,7 @@
 - Keyboard and Mouse.
 
 # How to install from this GitHub
-1. Install Java 17 or higher if you don't have it or don't know if you have it already. You can follow [this tutorial](https://www.javatpoint.com/javafx-how-to-install-java) of my personal choice or any other.
+1. Install Java 17 or higher (JDK or JRE) if you don't have it or don't know if you have it already. You can follow [this tutorial](https://www.javatpoint.com/javafx-how-to-install-java) of my personal choice or any other.
 2. Download the `.jar` file of the [latest release](https://github.com/Cristichi/FiveNightsAtCrisJava/releases/latest).
 3. (OPTIONAL) Create a new folder where you please, and place the `.jar` inside. Feel free to skip this step if you don't care where the executable is, since where it is doesn't really matter, it only for organizing things on your folders.
 4. Double-click the `.jar` file to start the game.
