@@ -1,7 +1,6 @@
 # Prerequisites
 - Java 17 or higher installed. Therefore any PC that can run Java 17 (Linux, Windows or MacOS).
-- At least 1GB of RAM. I mean RAM that is not in use before you open the game. The game uses this much to have all loaded after Night starts, including images and sounds.
-- At least a potato. The better the potato the more fluidly it should be.
+- At least 600MB of free RAM. The more the merrier, and this may vary depending on the version.
 - Keyboard and Mouse.
 
 # How to install from this GitHub
