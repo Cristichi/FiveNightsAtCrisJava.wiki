@@ -3,9 +3,7 @@
 Welcome to the Five Nights At Cris' wiki! To start playing right away, check [how to Install FNAC](https://github.com/Cristichi/FiveNightsAtCrisJava/wiki/Installing-Updating-FNAC).
 
 # Another Five Nights at Freddy's fangame
-Five Nights at Cris', or FNAC for short, is divided into a Tutorial Night and 6 Nights. On the Tutorial Night and some other Nights you can see a piece of paper explaining more or less how new Animatronics work. Also, on the Tutorial Night you will see some of the keybindings. You can use those keybindings, or your mouse, to play the game.
-
-Please feel free to try FNAC before reading the rest of this page, which will hint at how things work in detail. Sometimes discovering things on the fly works for a better experience!
+Five Nights at Cris', or FNAC for short, is divided into a Tutorial Night, 6 Nights, and then a Custom Night and a 8-hour challenge Night. On the Tutorial Night and some other Nights you can see a piece of paper explaining more or less how new Animatronic Drawings work.
 
 # Objective and basic mechanics
 You may want to survive the Tutorial Night, as well as each other Night, while working as a night-shift security guard at Cris' Restaurant. In order to do so, you must survive until 6 AM without running out of power. Unlike other iterations of FNAF, here you instantly lose if you run out of power instead of having a "power outage sequence" in which Freddy randomly decides how long to wait to kill you _(which may be subject to change since this is still WIP)_.
@@ -20,7 +18,7 @@ Additionally, you also have a Camera system to assist you. Turning Cameras on wi
 - You can use "W"/"S" or the up/down arrow keys to open or close the Cameras.
 - While watching Cameras, use your mouse to click on a Camera to start watching that Camera. You cannot move around or open/close doors while using the Cameras, but you can leave doors closed while you watch them.
 
-# Places
+# Tutorial map and Restaurant map
 Before you jump into the real thing, you will go through the Tutorial. The Tutorial happens on a simplified version of the real Restaurant, and you are tasked with keeping up with the basic game mechanics. Here you will also lean about Maria and Bob.
 
 Afterwards, you will be met at the Cris' Restaurant. It used to be a fun place for both adults and children to spend the day and/or have lunch/dinner, but after the Cataclysm it became hostile to customers. Your job is to keep the place running for a few Nights while the shareholders figure out what to do with the place. Also, the shareholders were adamant that you do not use too much power since the bills are crazy expensive already for a place that is not generating income at the moment.
@@ -29,6 +27,8 @@ At the Restaurant, once an Animatronic Drawing is at Corridors 3 or 4, they are 
 
 # Animatronics Drawings
 Each Drawing has a different personality, and their behaviour will speed-up each passing hour throughout each Night. But also, please be extra careful after you have completed a few Nights. Whatever makes them move, is growing stronger each day.
+
+If you have not yet tried the game, feel free to stop reading here and go ahead for your first Nights. Sometimes it is good to discover things on your own for the experience and to prove yourself. If you get stuck, you can always come here and see if you can plan a better approach!
 
 ## Maria
 Maria was programmed to be good with children, taking their orders to the Kitchen, and any complains or requests to the Offices. Later, the human shareholders and staff would check and review those complains and requests during meetings in the afternoon. Also, during show hours, she formed a music band with Bob, another Animatronic of the Restaurant, singing songs for the children.
