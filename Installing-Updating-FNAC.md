@@ -1,20 +1,21 @@
 # Prerequisites
 - Java 17 or higher installed. Therefore any PC that can run Java 17 (Linux, Windows or MacOS).
-- At least 600MB of free RAM. The more the merrier, and this may vary depending on the version.
+- At least 1.5 GB of free RAM. The first few Nights may use much less since there are less files to load with a lower number of Animatronic Drawings.
 - Keyboard and Mouse.
 
 # How to install from this GitHub
-1. Install Java 17 or higher (JDK or JRE) if you don't have it or don't know if you have it already. You can follow [this tutorial](https://www.javatpoint.com/javafx-how-to-install-java) of my personal choice or any other.
+1. Install Java 17 or higher (JDK or JRE) if you don't have it or don't know if you have it already. You can follow [this tutorial](https://www.javatpoint.com/javafx-how-to-install-java) or any other.
 2. Check the [latest release](https://github.com/Cristichi/FiveNightsAtCrisJava/releases/latest), click on Assets to expand its content, and download the `.jar` file.
 3. (OPTIONAL) Create a new folder where you please, and place the `.jar` inside. Feel free to skip this step if you don't care where the executable is, since where it is doesn't really matter, it only for organizing things on your folders.
 4. Double-click the `.jar` file to start the game.
 
 # How to install from Game Jolt
+1. Install Java 17 or higher (JDK or JRE) if you don't have it or don't know if you have it already. You can follow [this tutorial](https://www.javatpoint.com/javafx-how-to-install-java) or any other.
 [Game Jolt](https://gamejolt.com/app) is a gaming platform and social media focused on developing games and playing games made by other people. It allows small devs, or hobby devs like myself, to upload their creations there. The app version (not the web browser one) offers a game library with auto-updating which I have configured. If you want to use this method instead, follow these steps:
-1. Install the [Game Jolt app](https://gamejolt.com/app) on your computer. 
-2. Look for my game [my game on their platform](https://gamejolt.com/games/five_nights_at_cris/951759). If this link opens in the browser, try looking for it on the app.
-3. Install the game on the app (not downloading the .zip in the browser).
-4. Click Launch and enjoy!
+2. Install the [Game Jolt Client](https://gamejolt.com/app) on your computer. 
+3. Look for my game [my game on their platform](https://gamejolt.com/games/five_nights_at_cris/951759). If this link opens in the browser, try searching the name `Five Nights at Cris'` on the opened desktop app.
+4. Install the game and wait until it's downloaded and installed.
+5. Click Launch and enjoy!
 
 # How to update from GitHub
 1. Download the `.jar` file of the [latest release](https://github.com/Cristichi/FiveNightsAtCrisJava/releases/latest).
