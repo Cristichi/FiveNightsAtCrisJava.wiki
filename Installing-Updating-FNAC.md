@@ -3,13 +3,14 @@
 - At least 1.5 GB of free RAM. The first few Nights may use much less since there are less files to load with a lower number of Animatronic Drawings.
 - Keyboard and Mouse.
 
-# How to install from this GitHub
+# How to install from this GitHub _(recommended)_
 1. Install Java 17 or higher (JDK or JRE) if you don't have it or don't know if you have it already. You can follow [this tutorial](https://www.javatpoint.com/javafx-how-to-install-java) or any other.
 2. Check the [latest release](https://github.com/Cristichi/FiveNightsAtCrisJava/releases/latest), click on Assets to expand its content, and download the `.jar` file.
 3. (OPTIONAL) Create a new folder where you please, and place the `.jar` inside. Feel free to skip this step if you don't care where the executable is, since where it is doesn't really matter, it only for organizing things on your folders.
 4. Double-click the `.jar` file to start the game.
 
 # How to install from Game Jolt
+_(Please bear in mind that sometimes I forget to upload updates to Game Jolt. Thank you for your comprehension.)_
 1. Install Java 17 or higher (JDK or JRE) if you don't have it or don't know if you have it already. You can follow [this tutorial](https://www.javatpoint.com/javafx-how-to-install-java) or any other.
 [Game Jolt](https://gamejolt.com/app) is a gaming platform and social media focused on developing games and playing games made by other people. It allows small devs, or hobby devs like myself, to upload their creations there. The app version (not the web browser one) offers a game library with auto-updating which I have configured. If you want to use this method instead, follow these steps:
 2. Install the [Game Jolt Client](https://gamejolt.com/app) on your computer. 
