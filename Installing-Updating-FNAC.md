@@ -29,12 +29,3 @@ No need to do anything, their auto-update feature will take care of downloading 
 
 # How to configure
 You should be ready to play from the start. But, if you want, you can reduce the volume or change if the game runs in a window or fullscreen in the Settings page, by opening the game and clicking SETTINGS. You can always switch between windowed and fullscreen by pressing Alt+Enter or F11 at any point while the game is running.
-
-# Troubleshooting / Known issues
-## The game doesn't open!
-1. Make sure you have Java 17 installed.
-2. If you have it correctly installed and you are using Windows, it may be possible that the Windows association of .jar files (how Windows thinks .jar files must be executed) is broken. Try installing Java again, or look for similar issues on the Internet or StackOverflow in regards to opening .jar files.
-3. If nothing seems to work, please feel free to open a new Issue here on this GitHub project with as much information as you have of the error and what you tried. I may take some time to take a look, so please be patient and I will try to help you.
-
-## Game looks slow / It seems to go slower or faster from time to time
-It might be possible that your understanding of time is quite fast, or that your computer is having trouble running the game. Try closing the game, starting it again _(sorry that you will have to start your Night again)_ and click on SETTINGS. Reduce the number of FPS. The game is not going to impose much load on your RAM, CPU or GPU, but if you are having trouble with the performance after reducing the FPS to the minimum please contact me by opening and Issue here on this GitHub with details about your RAM, CPU and GPU.
