@@ -13,10 +13,10 @@ Each Night there are a number of Animatronic Drawings that will try to go into y
 Additionally, you also have a Camera system to assist you. Turning Cameras on will use power, but it will come in handy in order to prepare to close the door as soon as you hear something outside, and to discern when a sound you heard was important or not. Using the Cameras will make your survival easier, but using it too much will lead you to a power outage and die. If you want to use your Cameras less, you will need to listen to the sounds these Drawings make when they move.
 
 ## Keybindings
-- You can use the mouse, "A"/"D" or the left/right arrow keys to move left and right.
-- While looking at a door, you can press "Q"/"E" or the Space bar to close it. You cannot close a door unless you are looking at it.
-- You can use "W"/"S" or the up/down arrow keys to open or close the Cameras.
-- While watching Cameras, use your mouse to click on a Camera to start watching that Camera. You cannot move around or open/close doors while using the Cameras, but you can leave doors closed while you watch them.
+- To move: `A`/`D` or the `left arrow`/`right arrow` or move your mouse to the border of the screen.
+- To close/open a door: While looking at a door, press `Q`/`E`/`Space bar` to close it. You cannot close a door unless you are looking at it.
+- To close/open the Cameras: `W`/`S`/`up arrow`/`down arrow` or move the mouse to the zone indicated at the bottom of the screen. You cannot move around or open/close doors while using the Cameras.
+- To change Camera: While watching Cameras, use your mouse to click on a Camera to start watching that Camera.
 
 # Tutorial map and Restaurant map
 Before you jump into the real thing, you will go through the Tutorial. The Tutorial happens on a simplified version of the real Restaurant, and you are tasked with keeping up with the basic game mechanics. Here you will also lean about Maria and Bob.
