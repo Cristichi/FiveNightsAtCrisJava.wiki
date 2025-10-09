@@ -3,7 +3,7 @@
 Welcome to the Five Nights At Cris' wiki! To start playing right away, check [how to Install FNAC](https://github.com/Cristichi/FiveNightsAtCrisJava/wiki/Installing-Updating-FNAC).
 
 # Another Five Nights at Freddy's fangame
-Five Nights at Cris', or FNAC for short, is divided into a Tutorial Night, 6 Nights, and then a Custom Night and a 8-hour challenge Night. On the Tutorial Night and some other Nights you can see a piece of paper explaining more or less how new Animatronic Drawings work.
+Five Nights at Cris', or FNAC for short, is divided into a Tutorial Night, 6 Nights, and then a Custom Night where you can check on probably additional, more wacky, characters to play with.
 
 # Objective and basic game mechanics
 You may want to survive the Tutorial Night, as well as each other Night, while working as a night-shift security guard at Cris' Restaurant. In order to do so, you must survive until 6 AM without running out of power. Unlike other iterations of FNAF, here you instantly lose if you run out of power instead of having a "power outage sequence" in which Freddy randomly decides how long to wait to kill you _(which may be subject to change since this is still WIP)_.
