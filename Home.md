@@ -43,7 +43,7 @@ During Nights, he roams randomly while also avoiding the rooms close to the Offi
 ## Paco
 Paco was one of the most wonderful pieces of technology ever assembled. That is, until it became kind of a living drawing after the Cataclysm. Anyhow, it used to be a cook Animatronic! Kids would gather on the kitchen to see him cook their orders, it was so fun!
 
-During Nights, he likes to go to your left door. Also, perhaps he remembers his past inanimate live or something, but he keeps returning to the Kitchen. In any case, he seems to not like if you are not looking at the Cameras, giving him some sense that you are doing your work.
+During Nights, he likes to go to your left door. Also, perhaps he remembers his past inanimate live or something, but he keeps returning to the Kitchen. In any case, he seems to be less aggressive when you are looking at the Cameras. Perhaps he will like you as long as you are doing your work as security staff.
 
 ## Cris
 He used to be the owner of the Restaurant. And human. He was so cheerful, and childish but in a good way. He was good with kids, and his main motivation to run the Restaurant was not to have money, but to have fun and make people happy. One of the Animatronics was designed by him, with a wearable mode that allowed the Animatronic to roam free or be wear as a suit by him. He would put the Animatronic suit on to play with children during business hours, and everyone loved him. He had his suit on when the Cataclysm happened, turning into a drawing like the rest of inanimate objects. Sometimes there seems to be a little bit of his past self behind that sad face.
