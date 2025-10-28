@@ -1,6 +1,6 @@
 # Five Nights at Cris'
 
-Welcome to the Five Nights At Cris' wiki! To start playing right away, check [how to Install FNAC](https://github.com/Cristichi/FiveNightsAtCrisJava/wiki/Installing-Updating-FNAC).
+Welcome to the Five Nights At Cris' wiki! To start playing right away, check [how to Install FNAC](https://github.com/Cristichi/FiveNightsAtCrisJava/wiki/Installing-and-Updating-FNAC).
 
 # Another Five Nights at Freddy's fangame
 Five Nights at Cris', or FNAC for short, is divided into a Tutorial Night, 6 Nights, and then a Custom Night where you can check on probably additional, more wacky, characters to play with.
